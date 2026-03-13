@@ -1,0 +1,80 @@
+:root {
+    --main: #101828;
+    --gray: #8d929a;
+    --gray-light: #dadde1;
+    --badges: #f2f4f7;
+    --inputs: #f7f7f7;
+    --white: #fff;
+    --button: #3470ff;
+    --button-hover: #0b44cd;
+    --light-blue: #00aad4;
+    --bg: #f5f5f5;
+}
+
+:root {
+    --font-family: "Manrope", sans-serif;
+    --second-family: "Inter", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: inherit;
+    color: #121417;
+    background-color: #ffffff;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+a,
+select,
+input[type="checkbox"],
+input[type="radio"] {
+    cursor: pointer;
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0 16px;
+    max-width: 1440px;
+}

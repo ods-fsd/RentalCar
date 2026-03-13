@@ -1,0 +1,156 @@
+.pageInner {
+    padding: 84px 120px;
+    margin: 0 auto;
+}
+
+.backBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 20px 0 40px;
+    background: none;
+    border: none;
+    color: #3470ff;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.backBtn svg {
+    width: 18px;
+    height: 18px;
+    transition: transform 0.3s ease;
+}
+
+.backBtn:hover {
+    color: #0b44cd;
+}
+
+.backBtn:hover svg {
+    transform: translateX(-5px);
+}
+
+.mainWrapper {
+    display: flex;
+    gap: 72px;
+    align-items: flex-start;
+}
+
+.leftColumn {
+    flex: 0 0 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.imageBlock {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.image {
+    object-fit: cover;
+}
+
+
+
+.rightColumn {
+    flex: 1;
+}
+
+.titleRow {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #121417;
+}
+
+.idText {
+    font-size: 12px;
+    color: #8A8A89;
+}
+
+.metaRow {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 12px;
+    color: #121417;
+    margin-bottom: 16px;
+}
+
+.metaItem {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.metaIcon {
+    width: 16px;
+    height: 16px;
+    fill: #121417;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: 600;
+    color: #3470ff;
+    margin-bottom: 24px;
+}
+
+.description {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #121417;
+    max-width: 600px;
+    margin-bottom: 40px;
+}
+
+.section {
+    margin-bottom: 32px;
+}
+
+.sectionTitle {
+    font-size: 15px;
+    font-weight: 600;
+    color: #121417;
+    margin-bottom: 16px;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.listItem {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: #121417;
+    font-weight: 400;
+}
+
+.listIcon {
+    width: 14px;
+    height: 14px;
+    fill: #121417;
+}
+
+.loaderContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+}

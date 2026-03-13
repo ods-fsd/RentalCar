@@ -1,0 +1,65 @@
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.bgImage {
+    object-fit: cover;
+    object-position: center;
+    z-index: -2;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 436px 0 60px 0;
+    z-index: 1;
+}
+
+.content {
+    text-align: center;
+    color: #ffffff;
+}
+
+.title {
+    font: 700 60px / 1.2 var(--font-manrope);
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 16px;
+}
+
+.subtitle {
+    font: 600 24px / 1.33 var(--font-manrope);
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 40px;
+}
+
+.button {
+    border-radius: 12px;
+    padding: 12px 99px;
+    background: var(--button);
+    font: 600 16px / 1.25 var(--font-manrope);
+    color: var(--white);
+}
+
+.button:hover {
+    background: var(--button-hover);
+    transition: background-color 0.3s ease;
+}

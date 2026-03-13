@@ -1,0 +1,31 @@
+.header {
+    border-bottom: 1px solid rgba(18, 20, 23, 0.1);
+    padding: 24px 120px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navList {
+    display: flex;
+    gap: 32px;
+}
+
+.link {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.25;
+    text-align: center;
+    color: var(--main);
+    transition: color 0.3s ease;
+}
+
+.link:hover,
+.link:focus,
+.active {
+    color: var(--button-hover);
+}

@@ -1,0 +1,127 @@
+.formBlock {
+    border: 1px solid rgba(18, 20, 23, 0.1);
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.formTitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: #121417;
+    margin-bottom: 4px;
+}
+
+.formSubtitle {
+    font-size: 14px;
+    color: #8A8A89;
+    margin-bottom: 24px;
+}
+
+.formFields {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 30px;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 14px 18px;
+  background-color: #F7F7FB;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+  color: #121417;
+  font-family: inherit;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+    color: #8A8A89;
+}
+
+.textarea {
+    resize: none;
+    height: 100px;
+}
+
+.sendBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 160px;
+    height: 44px;
+    margin: 0 auto;
+    background-color: #3470ff;
+    color: white;
+    font-weight: 500;
+    font-size: 14px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.sendBtn:hover {
+    background-color: #0b44cd;
+}
+
+.datePickerWrapper {
+    width: 100%;
+}
+
+.datePickerFullWidth {
+    width: 100%;
+    display: block;
+}
+
+.customCalendar {
+  border-radius: 14px !important;
+  border: 1px solid rgba(18, 20, 23, 0.05) !important;
+  font-family: inherit !important;
+  box-shadow: 0px 4px 36px rgba(0, 0, 0, 0.03);
+  padding: 16px !important;
+}
+
+:global(.react-datepicker__header) {
+  background-color: white !important;
+  border-bottom: none !important;
+}
+
+.customCalendar :global(.react-datepicker__current-month) {
+  font-weight: 600;
+  color: #121417;
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.customCalendar :global(.react-datepicker__day-name) {
+  color: rgba(18, 20, 23, 0.5);
+  font-size: 12px;
+  width: 32px;
+  margin: 4px;
+}
+
+.customCalendar :global(.react-datepicker__day) {
+  color: #121417;
+  font-size: 14px;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  margin: 4px;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+:global(.react-datepicker__day--selected) {
+  background-color: #3470FF !important;
+  border-radius: 50% !important;
+  color: white !important;
+}
+
+:global(.react-datepicker__day:hover) {
+  background-color: #f3f3f2;
+  border-radius: 50% !important;
+}

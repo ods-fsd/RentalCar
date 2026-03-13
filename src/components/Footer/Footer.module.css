@@ -1,0 +1,33 @@
+.footer {
+    background-color: #F7F7FB;
+    padding: 60px 120px;
+}
+
+.footerInner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brandInfo {
+    max-width: 400px;
+}
+
+.logo {
+    display: block;
+    margin-bottom: 16px;
+}
+
+.description {
+    color: #8A8A89;
+    font-size: 14px;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+.copyright {
+    color: #8A8A89;
+    font-size: 14px;
+}

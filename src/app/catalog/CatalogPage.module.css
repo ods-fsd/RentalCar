@@ -1,0 +1,49 @@
+.catalogSection {
+    padding: 50px 0 150px;
+    margin: 0 120px;
+}
+
+.filtersPlaceholder {
+    margin-bottom: 50px;
+    height: 80px;
+    background: #f7f7fb;
+    border-radius: 12px;
+}
+
+.carGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 29px;
+    row-gap: 50px;
+    width: 100%;
+    max-width: 1184px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.loadMore {
+    display: block;
+    margin: 100px auto 0;
+    height: 48px;
+    padding: 0 44px;
+    background-color: transparent;
+    color: var(--main);
+    border: 1px solid var(--button);
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.loadMore:hover {
+    color: var(--main);
+    border: 1px solid var(--button-hover);
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.status {
+    text-align: center;
+    font-size: 18px;
+    color: var(--text-color);
+    margin-top: 40px;
+}

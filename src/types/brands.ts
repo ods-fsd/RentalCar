@@ -1,0 +1,1 @@
+export const brands = ["Buick", "Volvo", "HUMMER", "Subaru", "Mitsubishi", "Nissan", "Lincoln", "GMC", "Hyundai", "Mini", "Bentley", "Mercedes-Benz", "Aston Martin", "Pontiac", "Lamborghini", "Audi", "BMW", "Chevrolet", "Chrysler", "Kia", "Land Rover"];

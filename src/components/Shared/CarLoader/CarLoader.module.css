@@ -1,0 +1,72 @@
+.overlay {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 60px 0;
+}
+
+.fullPageOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(255, 255, 255, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.loaderContainer {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.spinnerRing {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 4px solid #F7F7FB;
+    border-bottom-color: #3470FF;
+    border-radius: 50%;
+    animation: rotation 1.2s linear infinite;
+}
+
+.carIconWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: carPulse 1.5s ease-in-out infinite;
+}
+
+.carIcon {
+    color: #3470FF;
+}
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes carPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+}

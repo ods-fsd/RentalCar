@@ -1,0 +1,142 @@
+.filterWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 18px;
+    padding: 20px 0;
+    margin-bottom: 50px;
+}
+
+.filterGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.label {
+    color: #8A8A89;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.selectBrand,
+.selectPrice {
+    width: 224px;
+    height: 48px;
+}
+
+.selectPrice {
+    width: 125px;
+}
+
+.mileageInputs {
+    display: flex;
+    align-items: center;
+}
+
+.inputWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.labelFrom,
+.labelTo {
+    position: absolute;
+    left: 24px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #121417;
+    pointer-events: none;
+}
+
+.inputFrom,
+.inputTo {
+    width: 160px;
+    height: 48px;
+    border: none;
+    outline: none;
+    background-color: #F7F7FB;
+    font-size: 18px;
+    font-weight: 500;
+    color: #121417;
+    padding-right: 36px;
+}
+
+.inputFrom {
+    border-radius: 14px 0 0 14px;
+    border-right: 1px solid rgba(138, 138, 137, 0.2);
+    padding-left: 74px;
+}
+
+.inputTo {
+    border-radius: 0 14px 14px 0;
+    padding-left: 54px;
+}
+
+.searchBtn {
+    height: 48px;
+    padding: 14px 44px;
+    background-color: #3470FF;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.searchBtn:hover {
+    background-color: #0B44CD;
+}
+
+.resetBtn {
+    height: 48px;
+    padding: 14px 44px;
+    background-color: transparent;
+    color: #3470FF;
+    border: 1px solid #3470FF;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.resetBtn:hover {
+    background-color: #3470FF;
+    color: white;
+}
+
+.clearInputBtn {
+    position: absolute;
+    right: 14px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    color: #8A8A89;
+    transition: color 0.2s ease;
+}
+
+.clearInputBtn:hover {
+    color: #121417;
+}
+
+.crossIcon {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
+
+.dropdownIcon {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: #121417;
+}
